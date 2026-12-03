@@ -2,7 +2,7 @@
 
 - **Excluded tags**: shadow
 - **Exclude unreleased**: true
-- **Date generated**: 2026-11-25
+- **Date generated**: 2026-12-03
 - **Excluded Pokemon**: ditto, deoxys_attack
 - **Attack IV assumed**: 15
 
@@ -39,8 +39,8 @@
 - **Gallade (Mega)** using _Charm_ (83%)
 - **Darmanitan (Galarian)** using _Ice Fang_ (81%)
 - **Baxcalibur** using _Ice Fang_ (79%)
+- **Clefable (Mega)** using _Charm_ (79%)
 - **Mewtwo (Mega Y)** using _Confusion_ (125%)
-- **Garchomp (Mega)** using _Dragon Tail_ (78%)
 
 # Anti-Electric ⚡
 
@@ -281,12 +281,12 @@ All Pokemon are normalized to neutral damage of Mewtwo (Mega Y) using Confusion
 - **Gardevoir (Mega)** using _Charm_ (80%)
 - **Raichu (Mega Y)** using _Charm_ (69%)
 - **Gallade (Mega)** using _Charm_ (66%)
+- **Clefable (Mega)** using _Charm_ (63%)
 - **Latias (Mega)** using _Charm_ (59%)
 - **Gardevoir** using _Charm_ (59%)
 - **Hatterene** using _Charm_ (59%)
 - **Primarina** using _Charm_ (58%)
 - **Raichu (Mega X)** using _Charm_ (57%)
-- **Togekiss** using _Charm_ (56%)
 
 ### Highest **fighting** (💪) fast move damage:
 

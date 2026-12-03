@@ -2,7 +2,7 @@
 
 - **Excluded tags**: none
 - **Exclude unreleased**: true
-- **Date generated**: 2026-11-25
+- **Date generated**: 2026-12-03
 - **Excluded Pokemon**: ditto, deoxys_attack
 - **Attack IV assumed**: 15
 
@@ -283,10 +283,10 @@ All Pokemon are normalized to neutral damage of Mewtwo (Mega Y) using Confusion
 - **Raichu (Mega Y)** using _Charm_ (69%)
 - **Gallade (Mega)** using _Charm_ (66%)
 - **Granbull (Shadow)** using _Charm_ (64%)
+- **Clefable (Mega)** using _Charm_ (63%)
 - **Latias (Mega)** using _Charm_ (59%)
 - **Gallade (Shadow)** using _Charm_ (59%)
 - **Gardevoir** using _Charm_ (59%)
-- **Hatterene** using _Charm_ (59%)
 
 ### Highest **fighting** (💪) fast move damage:
 
