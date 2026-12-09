@@ -624,7 +624,12 @@
             "mimikyu",
             "cramorant",
             "carbink",
-            "morpeko_full_belly"
+            "morpeko_full_belly",
+            "clefable",
+            "lanturn",
+            "skarmory",
+            "pyukumuku",
+            "sandslash_alolan"
           ]
         }
       ],
@@ -926,6 +931,29 @@
       "partySize": 3,
       "presetOnly": true,
       "title": "All Pokemon"
+    },
+    {
+      "exclude": [
+        {
+          "filterType": "tag",
+          "values": [
+            "mega"
+          ]
+        }
+      ],
+      "include": [
+        {
+          "filterType": "type",
+          "values": [
+            "ground",
+            "ice",
+            "rock",
+            "steel"
+          ]
+        }
+      ],
+      "name": "mountain",
+      "title": "Mountain Cup"
     },
     {
       "exclude": [
@@ -1457,7 +1485,7 @@
       "cup": "mega",
       "meta": "megagreat",
       "rules": [
-        "Pokemon must be at or below 1, 500 CP to enter.",
+        "Pokemon must be at or below 1,500 CP to enter.",
         "Mega Evolutions are eligible."
       ],
       "showCup": true,
@@ -1470,7 +1498,7 @@
       "cup": "mega",
       "meta": "megaultra",
       "rules": [
-        "Pokemon must be at or below 2, 500 CP to enter.",
+        "Pokemon must be at or below 2,500 CP to enter.",
         "Mega Evolutions are eligible."
       ],
       "showCup": true,
@@ -1490,6 +1518,19 @@
       "showFormat": true,
       "showMeta": true,
       "title": "Mega Master League"
+    },
+    {
+      "cp": 1500,
+      "cup": "mountain",
+      "meta": "mountain",
+      "rules": [
+        "Pokemon must be at or below 1,500 CP to enter.",
+        "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
+      ],
+      "showCup": true,
+      "showFormat": true,
+      "showMeta": true,
+      "title": "Mountain Cup"
     },
     {
       "cp": 1500,
@@ -1543,7 +1584,7 @@
       "meta": "premiermaster",
       "rules": [
         "No CP limit.",
-        "Legendary Pokémon,  Mythical Pokémon,  and Ultra Beasts are not eligible."
+        "Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible."
       ],
       "showCup": true,
       "showFormat": false,
@@ -18549,6 +18590,9 @@
       "eliteMoves": [
         "SURF"
       ],
+      "extraChargedMoves": [
+        "CHILLING_WATER_PLUS"
+      ],
       "family": {
         "id": "FAMILY_SLOWPOKE",
         "parent": "slowpoke_galarian"
@@ -18562,7 +18606,8 @@
       "speciesName": "Slowbro (Mega)",
       "tags": [
         "mega",
-        "shadoweligible"
+        "shadoweligible",
+        "supermega"
       ],
       "thirdMoveCost": 50000,
       "types": [
@@ -107577,6 +107622,6 @@
     "pancham",
     "pangoro"
   ],
-  "timestamp": "2026-12-02 00:20:53",
+  "timestamp": "2026-12-06 22:41:58",
   "title": "Default"
 }
