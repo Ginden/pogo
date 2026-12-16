@@ -489,6 +489,59 @@
           "filterType": "type",
           "name": "Type",
           "values": [
+            "fairy",
+            "fighting",
+            "grass",
+            "ground",
+            "steel"
+          ]
+        },
+        {
+          "filterType": "id",
+          "name": "Species",
+          "values": [
+            "nidorina",
+            "grimer",
+            "lanturn",
+            "magcargo",
+            "sableye",
+            "sableye_mega",
+            "pachirisu",
+            "drapion",
+            "crustle",
+            "malamar",
+            "malamar_mega",
+            "dragalge",
+            "minior_core",
+            "charjabug",
+            "carkol",
+            "coalossal"
+          ]
+        }
+      ],
+      "include": [
+        {
+          "filterType": "type",
+          "name": "Type",
+          "values": [
+            "dark",
+            "electric",
+            "ice",
+            "poison",
+            "rock"
+          ]
+        }
+      ],
+      "link": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon",
+      "name": "euic2027",
+      "title": "EUIC 2027 Championship Series Cup"
+    },
+    {
+      "exclude": [
+        {
+          "filterType": "type",
+          "name": "Type",
+          "values": [
             "dark",
             "fire",
             "flying",
@@ -678,6 +731,56 @@
       "partySize": 3,
       "presetOnly": true,
       "title": "Mega Halloween Cup"
+    },
+    {
+      "exclude": [
+        {
+          "filterType": "tag",
+          "values": [
+            "mega"
+          ]
+        },
+        {
+          "filterType": "id",
+          "leagues": [
+            500
+          ],
+          "values": [
+            "smeargle",
+            "articuno",
+            "celebi",
+            "ho_oh",
+            "hoopa",
+            "lugia",
+            "moltres",
+            "rayquaza",
+            "regice",
+            "regieleki",
+            "regigigas",
+            "shaymin",
+            "shaymin_sky",
+            "zapdos",
+            "morpeko_full_belly"
+          ]
+        }
+      ],
+      "include": [
+        {
+          "filterType": "type",
+          "values": [
+            "grass",
+            "normal",
+            "ice",
+            "ghost",
+            "flying",
+            "electric"
+          ]
+        }
+      ],
+      "name": "holiday",
+      "partySize": 3,
+      "presetOnly": true,
+      "title": "Holiday Cup"
     },
     {
       "exclude": [
@@ -954,6 +1057,84 @@
       ],
       "name": "mountain",
       "title": "Mountain Cup"
+    },
+    {
+      "exclude": [],
+      "excludeLowPokemon": 1,
+      "include": [
+        {
+          "filterType": "id",
+          "name": "Species",
+          "values": [
+            "arcanine",
+            "arcanine_hisuian",
+            "arcanine_shadow",
+            "boltund",
+            "dachsbun",
+            "delcatty",
+            "delphox",
+            "delphox_shadow",
+            "entei",
+            "entei_shadow",
+            "espeon",
+            "flareon",
+            "furfrou",
+            "glaceon",
+            "granbull",
+            "granbull_shadow",
+            "houndoom",
+            "houndoom_mega",
+            "houndoom_shadow",
+            "houndstone",
+            "incineroar",
+            "jolteon",
+            "leafeon",
+            "liepard",
+            "liepard_shadow",
+            "litleo",
+            "luxray",
+            "luxray_shadow",
+            "lycanroc_dusk",
+            "lycanroc_midday",
+            "lycanroc_midnight",
+            "mabosstiff",
+            "manectric",
+            "manectric_mega",
+            "manectric_shadow",
+            "meowscarada",
+            "meowstic",
+            "meowstic_female",
+            "mightyena",
+            "mightyena_shadow",
+            "perrserker",
+            "persian",
+            "persian_alolan",
+            "persian_shadow",
+            "purugly",
+            "purugly_shadow",
+            "pyroar",
+            "skuntank",
+            "skuntank_shadow",
+            "slurpuff",
+            "stoutland",
+            "suicune",
+            "suicune_shadow",
+            "sylveon",
+            "umbreon",
+            "vaporeon",
+            "zangoose",
+            "zeraora",
+            "zoroark",
+            "zoroark_hisuian"
+          ]
+        }
+      ],
+      "league": 1500,
+      "link": "https://devon.gg/",
+      "name": "paw",
+      "overrides": [],
+      "title": "Paw Cup",
+      "useDefaultMovesets": 1
     },
     {
       "exclude": [
@@ -1534,6 +1715,34 @@
     },
     {
       "cp": 1500,
+      "cup": "holiday",
+      "meta": "holiday",
+      "rules": [
+        "Pokemon must be at or below 1,500 CP to enter.",
+        "Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+      ],
+      "showCup": true,
+      "showFormat": true,
+      "showMeta": true,
+      "title": "Holiday Cup"
+    },
+    {
+      "cp": 1500,
+      "cup": "euic2027",
+      "meta": "euic2027",
+      "rules": [
+        "Pokemon must be at or below 1,500 CP to enter.",
+        "Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
+        "Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
+        "The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"
+      ],
+      "showCup": true,
+      "showFormat": true,
+      "showMeta": true,
+      "title": "EUIC 2027 Championship Series Cup"
+    },
+    {
+      "cp": 1500,
       "cup": "spectral",
       "meta": "spectral",
       "showCup": true,
@@ -1561,12 +1770,12 @@
     },
     {
       "cp": 1500,
-      "cup": "fable",
-      "meta": "fable",
+      "cup": "paw",
+      "meta": "paw",
       "showCup": true,
       "showFormat": true,
       "showMeta": true,
-      "title": "Devon Fable Cup"
+      "title": "Devon Paw Cup"
     },
     {
       "cp": 1500,
@@ -24617,6 +24826,9 @@
         "KARATE_CHOP"
       ],
       "level25CP": 1417,
+      "nicknames": [
+        "buzz"
+      ],
       "released": true,
       "speciesId": "electabuzz",
       "speciesName": "Electabuzz",
@@ -24682,7 +24894,11 @@
         "THUNDER_SHOCK",
         "KARATE_CHOP"
       ],
+      "nicknames": [
+        "buzz"
+      ],
       "released": true,
+      "searchPriority": 4,
       "speciesId": "electabuzz_shadow",
       "speciesName": "Electabuzz (Shadow)",
       "tags": [
@@ -45468,6 +45684,63 @@
       "released": true,
       "speciesId": "swalot",
       "speciesName": "Swalot",
+      "thirdMoveCost": 10000,
+      "types": [
+        "poison",
+        "none"
+      ]
+    },
+    {
+      "baseStats": {
+        "atk": 140,
+        "def": 159,
+        "hp": 225
+      },
+      "buddyDistance": 1,
+      "chargedMoves": [
+        "GUNK_SHOT",
+        "ICE_BEAM",
+        "SLUDGE_BOMB",
+        "ACID_SPRAY",
+        "SLUDGE"
+      ],
+      "defaultIVs": {
+        "cp1500": [
+          28.5,
+          5,
+          13,
+          15
+        ],
+        "cp2500": [
+          50,
+          15,
+          15,
+          15
+        ],
+        "cp500": [
+          9.5,
+          6,
+          15,
+          11
+        ]
+      },
+      "dex": 317,
+      "family": {
+        "id": "FAMILY_GULPIN",
+        "parent": "gulpin"
+      },
+      "fastMoves": [
+        "INFESTATION",
+        "ROCK_SMASH",
+        "MUD_SHOT"
+      ],
+      "released": true,
+      "speciesId": "swalotm",
+      "speciesName": "Swalot",
+      "tags": [
+        "duplicate",
+        "duplicateeuic"
+      ],
       "thirdMoveCost": 10000,
       "types": [
         "poison",
@@ -75287,6 +75560,7 @@
         "VOLT_SWITCH"
       ],
       "released": true,
+      "searchPriority": 3,
       "speciesId": "eelektrik",
       "speciesName": "Eelektrik",
       "thirdMoveCost": 10000,
@@ -95488,6 +95762,7 @@
         "VOLT_SWITCH"
       ],
       "released": true,
+      "searchPriority": 2,
       "speciesId": "boltund",
       "speciesName": "Boltund",
       "thirdMoveCost": 50000,
@@ -107622,6 +107897,6 @@
     "pancham",
     "pangoro"
   ],
-  "timestamp": "2026-12-06 22:41:58",
+  "timestamp": "2026-12-13 21:54:36",
   "title": "Default"
 }
