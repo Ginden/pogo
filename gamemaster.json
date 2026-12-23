@@ -1666,7 +1666,7 @@
       "cup": "mega",
       "meta": "megagreat",
       "rules": [
-        "Pokemon must be at or below 1,500 CP to enter.",
+        "Pokemon must be at or below 1, 500 CP to enter.",
         "Mega Evolutions are eligible."
       ],
       "showCup": true,
@@ -1679,7 +1679,7 @@
       "cup": "mega",
       "meta": "megaultra",
       "rules": [
-        "Pokemon must be at or below 2,500 CP to enter.",
+        "Pokemon must be at or below 2, 500 CP to enter.",
         "Mega Evolutions are eligible."
       ],
       "showCup": true,
@@ -1705,8 +1705,8 @@
       "cup": "mountain",
       "meta": "mountain",
       "rules": [
-        "Pokemon must be at or below 1,500 CP to enter.",
-        "Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
+        "Pokemon must be at or below 1, 500 CP to enter.",
+        "Only Rock-,  Ground-,  Ice-,  and Steel-type Pokémon are eligible."
       ],
       "showCup": true,
       "showFormat": true,
@@ -1718,8 +1718,8 @@
       "cup": "holiday",
       "meta": "holiday",
       "rules": [
-        "Pokemon must be at or below 1,500 CP to enter.",
-        "Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+        "Pokemon must be at or below 1, 500 CP to enter.",
+        "Only Normal-,  Grass-,  Electric-,  Flying-,  Ice-,  and Ghost-type Pokémon are eligible."
       ],
       "showCup": true,
       "showFormat": true,
@@ -1731,10 +1731,10 @@
       "cup": "euic2027",
       "meta": "euic2027",
       "rules": [
-        "Pokemon must be at or below 1,500 CP to enter.",
-        "Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
-        "Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
-        "The following Pokémon are not allowed: Nidorina, Grimer, Lanturn, Magcargo, Sableye, Mega Sableye, Pachirisu, Drapion, Crustle, Pachirisu, Malamar, Mega Malamar, Dragalge, Charjabug, Minior, Carkol, Coalossal"
+        "Pokemon must be at or below 1, 500 CP to enter.",
+        "Only Electric-,  Rock-,  Poison-,  Ice-,  and Dark-type Pokémon are eligible.",
+        "Grass-,  Ground-,  Fighting-,  Steel-,  and Fairy-type Pokémon are not eligible.",
+        "The following Pokémon are not allowed: Nidorina,  Grimer,  Lanturn,  Magcargo,  Sableye,  Mega Sableye,  Pachirisu,  Drapion,  Crustle,  Pachirisu,  Malamar,  Mega Malamar,  Dragalge,  Charjabug,  Minior,  Carkol,  Coalossal"
       ],
       "showCup": true,
       "showFormat": true,
@@ -1793,7 +1793,7 @@
       "meta": "premiermaster",
       "rules": [
         "No CP limit.",
-        "Legendary Pokémon, Mythical Pokémon, and Ultra Beasts are not eligible."
+        "Legendary Pokémon,  Mythical Pokémon,  and Ultra Beasts are not eligible."
       ],
       "showCup": true,
       "showFormat": false,
@@ -2059,6 +2059,24 @@
       "type": "water"
     },
     {
+      "abbreviation": "ArC",
+      "archetype": "Debuff",
+      "buffApplyChance": "1",
+      "buffTarget": "self",
+      "buffs": [
+        0,
+        -2
+      ],
+      "cooldown": 500,
+      "energy": 40,
+      "energyGain": 0,
+      "moveId": "ARMOR_CANNON",
+      "name": "Armor Cannon",
+      "power": 90,
+      "turns": 1,
+      "type": "fire"
+    },
+    {
       "archetype": "Multipurpose",
       "cooldown": 1500,
       "energy": 0,
@@ -2191,6 +2209,24 @@
       "power": 2,
       "turns": 1,
       "type": "dark"
+    },
+    {
+      "abbreviation": "BtB",
+      "archetype": "Boost",
+      "buffApplyChance": "1",
+      "buffTarget": "self",
+      "buffs": [
+        0,
+        1
+      ],
+      "cooldown": 500,
+      "energy": 40,
+      "energyGain": 0,
+      "moveId": "BITTER_BLADE",
+      "name": "Bitter Blade",
+      "power": 60,
+      "turns": 1,
+      "type": "fire"
     },
     {
       "archetype": "General",
@@ -2777,6 +2813,19 @@
       "moveId": "DISCHARGE",
       "name": "Discharge",
       "power": 55,
+      "turns": 1,
+      "type": "electric"
+    },
+    {
+      "abbreviation": "D+",
+      "archetype": "Spam/Bait",
+      "cooldown": 500,
+      "energy": 35,
+      "energyGain": 0,
+      "isMegaMove": true,
+      "moveId": "DISCHARGE_PLUS",
+      "name": "Discharge+",
+      "power": 50,
       "turns": 1,
       "type": "electric"
     },
@@ -4029,6 +4078,19 @@
       "type": "ice"
     },
     {
+      "abbreviation": "IB+",
+      "archetype": "General",
+      "cooldown": 500,
+      "energy": 50,
+      "energyGain": 0,
+      "isMegaMove": true,
+      "moveId": "ICE_BEAM_PLUS",
+      "name": "Ice Beam+",
+      "power": 80,
+      "turns": 1,
+      "type": "ice"
+    },
+    {
       "abbreviation": "IBu",
       "archetype": "Nuke",
       "buffApplyChance": ".3",
@@ -4636,6 +4698,18 @@
       "power": 11,
       "turns": 3,
       "type": "ground"
+    },
+    {
+      "abbreviation": "MtA",
+      "archetype": "Spam/Bait",
+      "cooldown": 500,
+      "energy": 40,
+      "energyGain": 0,
+      "moveId": "MULTI_ATTACK",
+      "name": "Multi-Attack",
+      "power": 75,
+      "turns": 1,
+      "type": "normal"
     },
     {
       "archetype": "Debuff",
@@ -45249,6 +45323,9 @@
         ]
       },
       "dex": 310,
+      "extraChargedMoves": [
+        "DISCHARGE_PLUS"
+      ],
       "family": {
         "id": "FAMILY_ELECTRIKE",
         "parent": "electrike"
@@ -45264,7 +45341,8 @@
       "speciesName": "Manectric (Mega)",
       "tags": [
         "shadoweligible",
-        "mega"
+        "mega",
+        "supermega"
       ],
       "thirdMoveCost": 50000,
       "types": [
@@ -50696,6 +50774,9 @@
         ]
       },
       "dex": 362,
+      "extraChargedMoves": [
+        "ICE_BEAM_PLUS"
+      ],
       "fastMoves": [
         "FROST_BREATH",
         "ICE_SHARD",
@@ -50706,7 +50787,8 @@
       "speciesId": "glalie_mega",
       "speciesName": "Glalie (Mega)",
       "tags": [
-        "mega"
+        "mega",
+        "supermega"
       ],
       "thirdMoveCost": 50000,
       "types": [
@@ -62771,6 +62853,67 @@
       "speciesName": "Froslass (Shadow)",
       "tags": [
         "shadow"
+      ],
+      "thirdMoveCost": 50000,
+      "types": [
+        "ice",
+        "ghost"
+      ]
+    },
+    {
+      "baseStats": {
+        "atk": 289,
+        "def": 194,
+        "hp": 172
+      },
+      "buddyDistance": 3,
+      "chargedMoves": [
+        "AVALANCHE",
+        "CRUNCH",
+        "SHADOW_BALL",
+        "TRIPLE_AXEL"
+      ],
+      "defaultIVs": {
+        "cp1500": [
+          14.5,
+          5,
+          14,
+          15
+        ],
+        "cp2500": [
+          24,
+          6,
+          15,
+          15
+        ],
+        "cp500": [
+          5,
+          12,
+          14,
+          15
+        ]
+      },
+      "dex": 478,
+      "family": {
+        "id": "FAMILY_SNORUNT",
+        "parent": "snorunt"
+      },
+      "fastMoves": [
+        "HEX",
+        "POWDER_SNOW"
+      ],
+      "level25CP": 1225,
+      "nicknames": [
+        "lass"
+      ],
+      "released": true,
+      "searchPriority": 2,
+      "speciesId": "froslass_mega",
+      "speciesName": "Froslass (Mega)",
+      "tags": [
+        "shadoweligible",
+        "mega",
+        "supermega"
       ],
       "thirdMoveCost": 50000,
       "types": [
@@ -91024,7 +91167,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91048,9 +91202,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally",
@@ -91072,7 +91232,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91096,9 +91267,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_bug",
@@ -91120,7 +91297,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91144,9 +91332,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_dark",
@@ -91168,7 +91362,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91192,9 +91397,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_dragon",
@@ -91216,7 +91427,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91240,9 +91462,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_electric",
@@ -91264,7 +91492,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91288,9 +91527,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_fairy",
@@ -91312,7 +91557,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91336,9 +91592,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_fighting",
@@ -91360,7 +91622,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91384,9 +91657,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_fire",
@@ -91408,7 +91687,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91432,9 +91722,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_flying",
@@ -91456,7 +91752,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91480,9 +91787,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_ghost",
@@ -91504,7 +91817,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91528,9 +91852,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_grass",
@@ -91552,7 +91882,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91576,9 +91917,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_ground",
@@ -91600,7 +91947,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91624,9 +91982,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_ice",
@@ -91648,7 +92012,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91672,9 +92047,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_poison",
@@ -91696,7 +92077,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91720,9 +92112,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_psychic",
@@ -91744,7 +92142,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91768,9 +92177,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_rock",
@@ -91792,7 +92207,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91816,9 +92242,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_steel",
@@ -91840,7 +92272,18 @@
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ],
       "defaultIVs": {
         "cp1500": [
@@ -91864,9 +92307,15 @@
       },
       "dex": 773,
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "released": false,
       "speciesId": "silvally_water",
@@ -107897,6 +108346,6 @@
     "pancham",
     "pangoro"
   ],
-  "timestamp": "2026-12-13 21:54:36",
+  "timestamp": "2026-12-23 01:49:20",
   "title": "Default"
 }
