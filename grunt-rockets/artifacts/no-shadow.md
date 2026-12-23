@@ -2,7 +2,7 @@
 
 - **Excluded tags**: shadow
 - **Exclude unreleased**: true
-- **Date generated**: 2026-12-16
+- **Date generated**: 2026-12-23
 - **Excluded Pokemon**: ditto, deoxys_attack
 - **Attack IV assumed**: 15
 
@@ -366,11 +366,11 @@ All Pokemon are normalized to neutral damage of Mewtwo (Mega Y) using Confusion
 - **Darmanitan (Galarian)** using _Ice Fang_ (65%)
 - **Baxcalibur** using _Ice Fang_ (63%)
 - **Glalie (Mega)** using _Frost Breath_ (55%)
+- **Froslass (Mega)** using _Powder Snow_ (53%)
 - **Zamazenta (Hero)** using _Ice Fang_ (52%)
 - **Glaceon** using _Frost Breath_ (52%)
 - **Zamazenta (Crowned Shield)** using _Ice Fang_ (52%)
 - **Avalugg** using _Ice Fang_ (49%)
-- **Jynx** using _Frost Breath_ (49%)
 
 ### Highest **normal** (⚪) fast move damage:
 
